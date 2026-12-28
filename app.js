@@ -236,17 +236,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const description = document.querySelector("[data-contact-description]");
     if (description) description.textContent = contact.description;
     const map = document.querySelector("[data-map]");
-    if (map) map.innerHTML = `<iframe src="${data.map.embedUrl}" title="ist kesintisiz güç konumu" loading="lazy"></iframe>`;
+    if (map) map.innerHTML = `<iframe src="${data.map.embedUrl}" title="ist kesintisiz güç konumu" loading="eager"></iframe>`;
   };
 
-  document.querySelectorAll("[data-footer]").forEach((slot) => {
-    slot.outerHTML = `<footer class="footer"><div class="container footer-main">
-      <div><a class="brand" href="index.html"><img class="brand-logo" src="assets/images/logo.png" alt="ist kesintisiz güç"></a><p style="margin-top:20px">${data.footer.description}</p></div>
-      <div><h3>Kurumsal</h3><a href="index.html">Ana Sayfa</a><a href="kurumsal.html">Kurumsal</a><a href="urunler.html">Ürünler</a><a href="hizmetler.html">Servis &amp; Bakım</a><a href="referanslar.html">Referanslar</a><a href="iletisim.html">İletişim</a></div>
-      <div><h3>Hizmetler</h3><a href="urunler.html">UPS Satışı</a><a href="hizmetler.html">Standart Bakım</a><a href="hizmetler.html">Premium Bakım</a><a href="hizmetler.html">Teknik Servis</a><a href="istanbul-ups.html">UPS Seçim ve Teklif Rehberi</a><a href="cekmekoy-ups.html">Çekmeköy UPS Satış ve Servis</a></div>
-      <div><h3>İletişim</h3><p>⌖ <span data-contact-address></span></p><p>⌕ <span data-contact-phone></span></p><p>✉ <span data-contact-email></span></p></div>
-    </div><div class="footer-bottom"><div class="container"><span>${data.footer.copyright}</span><span>Tüm hakları saklıdır</span></div></div></footer>`;
-  });
   const renderWhatsApp = () => {
     const wa = data.whatsapp;
     if (!wa || document.querySelector(".wa-widget")) return;
@@ -284,6 +276,12 @@ document.addEventListener("DOMContentLoaded", () => {
       <span class="wa-teaser" aria-hidden="true">${wa.teaser}</span>
       <button class="wa-toggle" type="button" aria-expanded="false" aria-controls="wa-panel" aria-label="WhatsApp ile yazın">${icon}</button>`;
     document.body.append(widget);
+    // Mobilde sabit duran telefon butonu
+    const call = document.createElement("a");
+    call.className = "call-sticky";
+    call.href = `tel:+90${data.contact.phone.replace(/\D/g, "").replace(/^0/, "")}`;
+    call.textContent = "✆ Hemen Ara";
+    document.body.append(call);
     const panel = widget.querySelector(".wa-panel");
     const toggleButton = widget.querySelector(".wa-toggle");
     const input = widget.querySelector(".wa-input");
@@ -334,7 +332,18 @@ document.addEventListener("DOMContentLoaded", () => {
       const url = `https://wa.me/${data.whatsapp.number}?text=${encodeURIComponent(lines.join("\n"))}`;
       form.querySelector("[data-contact-wa-fallback]").href = url;
       form.querySelector(".notice").style.display = "block";
-      if (!window.open(url, "_blank", "noopener")) location.href = url;
+      // "noopener" ile window.open her zaman null döner; açılıp açılmadığını anlamak için opener'ı elle kesiyoruz.
+      const popup = window.open(url, "_blank");
+      if (!popup) { location.href = url; return; }
+      popup.opener = null;
+      try { sessionStorage.setItem("wa-talep", url); } catch { /* depolama kapalıysa genel bağlantı kullanılır */ }
+      location.href = "tesekkurler.html";
     });
+  }
+  const retry = document.querySelector("[data-wa-retry]");
+  if (retry) {
+    let saved = "";
+    try { saved = sessionStorage.getItem("wa-talep") || ""; sessionStorage.removeItem("wa-talep"); } catch { /* yok say */ }
+    if (saved.startsWith("https://wa.me/")) retry.href = saved;
   }
 });

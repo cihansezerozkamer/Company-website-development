@@ -98,7 +98,6 @@ body {
     --bs-success-bg-subtle: #d1e7dd;
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap');
 
 /* IST Kesintisiz Güç site styles */
 :root {
@@ -409,3 +408,28 @@ textarea.field { min-height: 130px; resize: vertical; }
 .document-heading { margin-top: 42px; font-size: clamp(1.4rem, 3vw, 2rem); }
 .reference-names { columns: 2 220px; padding-left: 1.2rem; }
 .btn-whatsapp.full { color: #fff; }
+
+/* Sık sorulan sorular, uygulamalar, sabit telefon butonu */
+.faq-list { display: grid; gap: 12px; margin: 24px 0 40px; }
+.faq-list details { padding: 16px 20px; border: 1px solid var(--line); border-radius: 7px; background: #fff; }
+.faq-list summary { font-weight: 700; cursor: pointer; }
+.faq-list p { margin: 12px 0 0; color: #475569; }
+.case { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center; margin: 0 0 32px; padding: 26px; border: 1px solid var(--line); border-radius: 7px; background: #fff; }
+.case img { display: block; width: 100%; height: auto; max-height: 460px; object-fit: contain; border-radius: 5px; }
+.case h2 { margin: 0 0 14px; }
+.case li, .case p { line-height: 1.7; }
+.form-privacy { margin: 0; font-size: .85rem; color: #475569; }
+.form-privacy a { text-decoration: underline; }
+.call-sticky { display: none; }
+@media (max-width: 900px) {
+    .case { grid-template-columns: 1fr; }
+    .call-sticky { position: fixed; left: max(14px, env(safe-area-inset-left)); bottom: max(14px, env(safe-area-inset-bottom)); z-index: 59; display: inline-flex; align-items: center; min-height: 56px; padding: 0 22px; border-radius: 28px; background: #881b1e; color: #fff; font-weight: 700; box-shadow: 0 8px 24px rgba(14,14,14,.28); }
+    .footer-bottom { padding-bottom: 88px; }
+}
+@media print { .call-sticky { display: none; } }
+@media (max-width: 620px) { .local-seo > p > .btn { margin: 5px 3px; } }
+/* Orta genişlikte logo menünün üstüne binmesin */
+@media (min-width: 901px) and (max-width: 1320px) {
+    .logo-container { width: 300px; }
+    .main-nav { gap: 24px; }
+}

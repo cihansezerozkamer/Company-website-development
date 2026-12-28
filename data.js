@@ -3,26 +3,26 @@ window.siteData = {
   servicesTitle: "İstanbul UPS Servisi, Bakım ve Kurulum",
   servicesDescription: "Çekmeköy merkezimizden İstanbul genelinde UPS teknik servis, kesintisiz güç kaynağı bakımı, satış ve kurulum desteği sunuyoruz.",
   references: [
-    { image: "references/2.png", name: "Referans 02" },
-    { image: "references/3.png", name: "Referans 03" },
-    { image: "references/5.png", name: "Referans 05" },
+    { image: "references/2.png", name: "Boğaziçi Üniversitesi" },
+    { image: "references/3.png", name: "İstanbul Üniversitesi" },
+    { image: "references/5.png", name: "Kıyı Emniyeti Genel Müdürlüğü" },
     { image: "references/6.png", name: "Referans 06" },
-    { image: "references/8.png", name: "Referans 08" },
-    { image: "references/12.png", name: "Referans 12" },
-    { image: "references/13.png", name: "Referans 13" },
-    { image: "references/14.png", name: "Referans 14" },
-    { image: "references/15.png", name: "Referans 15" },
-    { image: "references/16.png", name: "Referans 16" },
-    { image: "references/17.png", name: "Referans 17" },
-    { image: "references/20.png", name: "Referans 20" },
-    { image: "references/22.png", name: "Referans 22" },
-    { image: "references/23.png", name: "Referans 23" },
-    { image: "references/26.png", name: "Referans 26" },
-    { image: "references/27.png", name: "Referans 27" },
-    { image: "references/19.jpg", name: "Referans 19" },
-    { image: "references/21.jpg", name: "Referans 21" },
-    { image: "references/24.jpg", name: "Referans 24" },
-    { image: "references/26.jpg", name: "Referans 26" },
+    { image: "references/8.png", name: "Yücel Boru ve Profil" },
+    { image: "references/12.png", name: "Burulaş" },
+    { image: "references/13.png", name: "Alpermoda" },
+    { image: "references/14.png", name: "Afyon Çimento / Çimsa" },
+    { image: "references/15.png", name: "Delta Hospital / FSM Tıp Merkezi" },
+    { image: "references/16.png", name: "Derne Temiz Enerji Üretim A.Ş." },
+    { image: "references/17.png", name: "DSİ" },
+    { image: "references/20.png", name: "Fatih Ökçe" },
+    { image: "references/22.png", name: "TOSB İstanbul Tuzla Organize Sanayi Bölgesi" },
+    { image: "references/23.png", name: "OTA & Jinemed Hastanesi" },
+    { image: "references/26.png", name: "Özdepen" },
+    { image: "references/27.png", name: "Seft" },
+    { image: "references/19.jpg", name: "Euromed Görüntüleme ve Tanı Merkezi" },
+    { image: "references/21.jpg", name: "IdeaSoft" },
+    { image: "references/24.jpg", name: "Kaanmed" },
+    { image: "references/26.jpg", name: "Rapsodi" },
   ],
   services: [
     {
@@ -62,7 +62,7 @@ contact: {
   description: "İST KESİNTİSİZ GÜÇ KAYNAKLARI VE ENERJİ SİSTEMLERİ SAN. TİC. LTD. ŞTİ. kesintisiz güç kaynakları, regülatörler ve endüstriyel akü sistemlerinde satış, bakım ve onarım çözümleri sunan güvenilir iş ortağınızdır."
 },
 map: {
-  embedUrl: "https://www.google.com/maps?q=Fevzi%20Çakmak%20Cd%20No%3A11%2C%20Kirazlıdere%2C%2034788%20Çekmeköy%2Fİstanbul&output=embed",
+  embedUrl: "https://maps.google.com/maps?q=Fevzi%20Çakmak%20Cd%20No%3A11%2C%20Kirazlıdere%2C%2034788%20Çekmeköy%2Fİstanbul&output=embed",
   label: "Harita alanı — Kirazlıdere / Çekmeköy, İstanbul"
 },
 whatsapp: {
@@ -88,20 +88,20 @@ whatsapp: {
 
 Object.assign(window.siteData, {
   homeSlides: [
-    { src: "anasayfa/anasayfa1.png", type: "image", alt: "Ana Sayfa 1" }, { src: "anasayfa/anasayfa2.jpeg", type: "image", alt: "Ana Sayfa 2" }, { src: "anasayfa/anasayfa3.mp4", type: "video", alt: "Ana Sayfa 3" }, { src: "anasayfa/anasayfa4.mp4", type: "video", alt: "Ana Sayfa 4" }, { src: "anasayfa/anasayfa5.jpeg", type: "image", alt: "Ana Sayfa 5" }, { src: "anasayfa/anasayfa6.mp4", type: "video", alt: "Ana Sayfa 6" }
+    { src: "anasayfa/anasayfa1.jpg", type: "image", alt: "Harp Akademileri Komutanlığı akü değişimi çalışması" }, { src: "anasayfa/anasayfa2.jpeg", type: "image", alt: "UPS cihazının bakım öncesi ve sonrası" }, { src: "anasayfa/anasayfa3.mp4", type: "video", alt: "Çalışmalarımızdan video 1" }, { src: "anasayfa/anasayfa4.mp4", type: "video", alt: "Çalışmalarımızdan video 2" }, { src: "anasayfa/anasayfa5.jpeg", type: "image", alt: "Sevkiyata hazır paletli UPS cihazları" }, { src: "anasayfa/anasayfa6.mp4", type: "video", alt: "Çalışmalarımızdan video 3" }
   ],
   products: [
-    { id: "line-interactive-ups", image: "products/thumbnails/line-interactive-ups-red.png", title: "Line Interactive UPS", description: "Bilgisayar ve POS sistemleri için UPS.", document: "products/LİNE İNT. UPS.docx", documentImages: { "media/image2.png": "products/line-int.jpeg" } },
-    { id: "asansor-ups", image: "products/thumbnails/asansor-ups-red.png", title: "Asansör UPS", description: "Asansör sistemleri için UPS.", document: "products/ASANSÖR UPS.docx" },
-    { id: "rack-mount-online-ups", image: "products/thumbnails/rack-mount-1-2-3-kva-red.png", title: "Rack Mount 1-2-3 KVA", description: "Server ve network sistemleri için 1 faz giriş, 1 faz çıkış özellikli UPS.", document: "products/RACK-TOWER 1-2-3 KVA..docx" },
-    { id: "rack-tower-6-10-kva", image: "products/thumbnails/rack-tower-6-10-kva-red.png", title: "Rack Tower 6-10 KVA", description: "Rack ve tower kurulumları için 1 faz giriş, 1 faz çıkış özellikli UPS.", document: "products/RACK-TOWER 6-10 KVA. - Cosq1.docx" },
-    { id: "6-10-kva", image: "products/thumbnails/6-10-kva-red.png", title: "6-10 KVA", description: "1 faz giriş, 1 faz çıkış özellikli UPS.", document: "products/6-10 KVA..docx" },
-    { id: "10-20-kva", image: "products/thumbnails/10-20-kva.png", title: "10-20 KVA", description: "3 faz giriş, 1 faz çıkış özellikli UPS.", document: "products/N_SERISI_10-20_kVA_Urun_Brosuru.pdf", documentPages: ["products/documents/10-20-kva-1.png", "products/documents/10-20-kva-2.png"] },
-    { id: "10-120-kva", image: "products/thumbnails/10-120-kva.png", title: "10-120 KVA", description: "3 faz giriş, 3 faz çıkış özellikli UPS.", document: "products/BTR_SERISI_10-120_kVA_Urun_Brosuru.pdf", documentPages: ["products/documents/10-120-kva-1.png", "products/documents/10-120-kva-2.png"] },
-    { id: "160-800-kva", image: "products/thumbnails/160-800-kva.png", title: "160-800 KVA", description: "3 faz giriş, 3 faz çıkış özellikli UPS.", document: "products/BTR_SERISI_160-800_kVA_Urun_Brosuru.pdf", documentPages: ["products/documents/160-800-kva-1.png", "products/documents/160-800-kva-2.png"] },
+    { id: "line-interactive-ups", image: "products/thumbnails/line-interactive-ups-red.jpg", title: "Line Interactive UPS", description: "Bilgisayar ve POS sistemleri için UPS.", document: "products/LİNE İNT. UPS.docx", documentImages: { "media/image2.png": "products/line-int.jpeg" } },
+    { id: "asansor-ups", image: "products/thumbnails/asansor-ups-red.jpg", title: "Asansör UPS", description: "Asansör sistemleri için UPS.", document: "products/ASANSÖR UPS.docx" },
+    { id: "rack-mount-online-ups", image: "products/thumbnails/rack-mount-1-2-3-kva-red.jpg", title: "Rack Mount 1-2-3 KVA", description: "Server ve network sistemleri için 1 faz giriş, 1 faz çıkış özellikli UPS.", document: "products/RACK-TOWER 1-2-3 KVA..docx" },
+    { id: "rack-tower-6-10-kva", image: "products/thumbnails/rack-tower-6-10-kva-red.jpg", title: "Rack Tower 6-10 KVA", description: "Rack ve tower kurulumları için 1 faz giriş, 1 faz çıkış özellikli UPS.", document: "products/RACK-TOWER 6-10 KVA. - Cosq1.docx" },
+    { id: "6-10-kva", image: "products/thumbnails/6-10-kva-red.jpg", title: "6-10 KVA", description: "1 faz giriş, 1 faz çıkış özellikli UPS.", document: "products/6-10 KVA..docx" },
+    { id: "10-20-kva", image: "products/thumbnails/10-20-kva.jpg", title: "10-20 KVA", description: "3 faz giriş, 1 faz çıkış özellikli UPS.", document: "products/N_SERISI_10-20_kVA_Urun_Brosuru.pdf", documentPages: ["products/documents/10-20-kva-1.webp", "products/documents/10-20-kva-2.webp"] },
+    { id: "10-120-kva", image: "products/thumbnails/10-120-kva.jpg", title: "10-120 KVA", description: "3 faz giriş, 3 faz çıkış özellikli UPS.", document: "products/BTR_SERISI_10-120_kVA_Urun_Brosuru.pdf", documentPages: ["products/documents/10-120-kva-1.webp", "products/documents/10-120-kva-2.webp"] },
+    { id: "160-800-kva", image: "products/thumbnails/160-800-kva.jpg", title: "160-800 KVA", description: "3 faz giriş, 3 faz çıkış özellikli UPS.", document: "products/BTR_SERISI_160-800_kVA_Urun_Brosuru.pdf", documentPages: ["products/documents/160-800-kva-1.webp", "products/documents/160-800-kva-2.webp"] },
   ],
   references: [
-    { image: "references/main1.png", name: "Harp Akademileri" }, { image: "references/main2.jpg", name: "Bayraktar" }, { image: "references/main3.png", name: "Polat", theme: "dark" }, { image: "references/main4.png", name: "UNO" }, { image: "references/2.png", name: "Referans 02" }, { image: "references/3.png", name: "Referans 03" }, { image: "references/5.png", name: "Referans 05" }, { image: "references/8.png", name: "Referans 08" }, { image: "references/12.png", name: "Referans 12" }, { image: "references/13.png", name: "Referans 13" }, { image: "references/14.png", name: "Referans 14" }, { image: "references/15.png", name: "Referans 15" }, { image: "references/16.png", name: "Referans 16" }, { image: "references/17.png", name: "Referans 17" }, { image: "references/20.png", name: "Referans 20" }, { image: "references/22.png", name: "Referans 22" }, { image: "references/23.png", name: "Referans 23" }, { image: "references/26.png", name: "Referans 26" }, { image: "references/27.png", name: "Referans 27" }, { image: "references/19.jpg", name: "Referans 19" }, { image: "references/21.jpg", name: "Referans 21" }, { image: "references/24.jpg", name: "Referans 24" }, { image: "references/26.jpg", name: "Referans 26" }, { image: "references/central hospital.jpg", name: "Central Hospital" }, { image: "references/delta.webp", name: "Delta" }, { image: "references/doku-logo-7.png.webp", name: "Doku" }, { image: "references/doğruer.png", name: "Doğruer" }, { image: "references/eskişehir.jpg", name: "Eskişehir" }, { image: "references/kendal.jpg", name: "Kendal" }, { image: "references/megapolnewlogo.png.webp", name: "Megapol" }, { image: "references/mediplus-logo.png", name: "Mediplus" }, { image: "references/MİMAR-SİNAN-GÜZEL-SANATLAR-ÜNİVERSİTESİ-logo1.jpg", name: "Mimar Sinan Güzel Sanatlar Üniversitesi" }, { image: "references/ota-logo.png", name: "OTA" }, { image: "references/pendik veteriner.jpg", name: "Pendik Veteriner" }, { image: "references/sertrans.png", name: "Sertrans" }, { image: "references/Tarım Müdürlüğü.png", name: "Tarım Müdürlüğü" }, { image: "references/yurtbay.svg", name: "Yurtbay" }
+    { image: "references/main1.png", name: "Harp Akademileri" }, { image: "references/main2.jpg", name: "Bayraktar" }, { image: "references/main3.png", name: "Polat", theme: "dark" }, { image: "references/main4.png", name: "UNO" }, { image: "references/2.png", name: "Boğaziçi Üniversitesi" }, { image: "references/3.png", name: "İstanbul Üniversitesi" }, { image: "references/5.png", name: "Kıyı Emniyeti Genel Müdürlüğü" }, { image: "references/8.png", name: "Yücel Boru ve Profil" }, { image: "references/12.png", name: "Burulaş" }, { image: "references/13.png", name: "Alpermoda" }, { image: "references/14.png", name: "Afyon Çimento / Çimsa" }, { image: "references/15.png", name: "Delta Hospital / FSM Tıp Merkezi" }, { image: "references/16.png", name: "Derne Temiz Enerji Üretim A.Ş." }, { image: "references/17.png", name: "DSİ" }, { image: "references/20.png", name: "Fatih Ökçe" }, { image: "references/22.png", name: "TOSB İstanbul Tuzla Organize Sanayi Bölgesi" }, { image: "references/23.png", name: "OTA & Jinemed Hastanesi" }, { image: "references/26.png", name: "Özdepen" }, { image: "references/27.png", name: "Seft" }, { image: "references/19.jpg", name: "Euromed Görüntüleme ve Tanı Merkezi" }, { image: "references/21.jpg", name: "IdeaSoft" }, { image: "references/24.jpg", name: "Kaanmed" }, { image: "references/26.jpg", name: "Rapsodi" }, { image: "references/central hospital.jpg", name: "Central Hospital" }, { image: "references/delta.webp", name: "Delta" }, { image: "references/doku-logo-7.png.webp", name: "Doku Clinic" }, { image: "references/doğruer.png", name: "Doğruer" }, { image: "references/eskişehir.jpg", name: "Eskişehir Barosu" }, { image: "references/kendal.jpg", name: "Kendal Elektrik" }, { image: "references/megapolnewlogo.png.webp", name: "Özel Megapol Hastanesi" }, { image: "references/mediplus-logo.png", name: "Mediplus" }, { image: "references/MİMAR-SİNAN-GÜZEL-SANATLAR-ÜNİVERSİTESİ-logo1.jpg", name: "Mimar Sinan Güzel Sanatlar Üniversitesi" }, { image: "references/ota-logo.png", name: "OTA & Jinemed Hastanesi" }, { image: "references/pendik veteriner.jpg", name: "Pendik Veteriner Kontrol Enstitüsü" }, { image: "references/sertrans.png", name: "Sertrans Logistics" }, { image: "references/Tarım Müdürlüğü.png", name: "Tarım Müdürlüğü" }, { image: "references/yurtbay.svg", name: "Yurtbay Seramik" }
   ]
 });
 
@@ -276,3 +276,19 @@ const productContent = {
   }
 };
 window.siteData.products.forEach((product) => Object.assign(product, productContent[product.id]));
+
+// Ana sayfadaki sık sorulan sorular. Google'a giden FAQPage verisi de buradan üretilir.
+window.siteData.faq = [
+  { q: "Kesintisiz güç kaynağı (UPS) ne işe yarar?", a: "UPS, elektrik kesildiğinde bağlı cihazları aküden besler. Böylece bilgisayar, sunucu, asansör ve üretim ekipmanları ani kesintide kapanmaz." },
+  { q: "Kaç kVA UPS almalıyım?", a: "Bağlanacak cihazların toplam tüketimini watt olarak toplayın ve ileride eklenecek cihazlar için %20–30 pay bırakın. Cihaz listenizi gönderirseniz uygun gücü birlikte belirleriz." },
+  { q: "Elektrik kesilince UPS ne kadar süre çalışır?", a: "Süre, bağlı yükün gücüne ve akü kapasitesine göre değişir. İhtiyacınız olan süreyi dakika olarak belirtin; akü düzenini buna göre planlayalım." },
+  { q: "Başka marka UPS cihazlarına da servis veriyor musunuz?", a: "Evet, her marka ve model UPS için servis veriyoruz. Marka, model, güç değeri ve varsa hata kodunu iletmeniz yeterli." },
+  { q: "İstanbul'un hangi bölgelerine hizmet veriyorsunuz?", a: "Çekmeköy merkezimizden İstanbul'un Anadolu ve Avrupa yakasına satış, kurulum, bakım ve yerinde teknik servis hizmeti veriyoruz." }
+];
+
+// Uygulamalar sayfası. Yalnızca gerçekten yapılmış işleri ekleyin; fotoğraf assets/images altında olmalı.
+window.siteData.cases = [
+  { title: "Harp Akademileri Komutanlığı akü değişimi", image: "anasayfa/anasayfa1.jpg", width: 1600, height: 900, alt: "Harp Akademileri Komutanlığı'nda UPS akü değişimi yapan ekibimiz", facts: ["Kurum: Harp Akademileri Komutanlığı", "Yapılan iş: UPS akü değişimi", "Kapsam: 120 adet 100 Ah akü"], text: "Kurumun kesintisiz güç sisteminde kullanılan 120 adet 100 Ah akü ekibimiz tarafından değiştirildi." },
+  { title: "UPS bakımı: öncesi ve sonrası", image: "anasayfa/anasayfa2.jpeg", width: 1402, height: 1122, alt: "Aynı UPS cihazının bakım öncesi tozlu ve bakım sonrası temizlenmiş hâli", facts: ["Yapılan iş: UPS bakımı ve temizliği"], text: "Tozlu ortamda çalışan UPS cihazının bakım öncesi ve sonrası hâli. Düzenli bakım, cihazın ve akülerin durumunu arıza çıkmadan görmeyi sağlar." },
+  { title: "Yurt dışı UPS sevkiyatı", image: "anasayfa/anasayfa5.jpeg", width: 1200, height: 1600, alt: "Atölyede paletler üzerinde sevkiyata hazır online UPS cihazları", facts: ["Yapılan iş: UPS satışı ve sevkiyat hazırlığı", "Teslim: Yurt dışı"], text: "Yurt dışı siparişi için hazırlanan farklı güçlerdeki UPS cihazları, sevkiyat öncesi paletlenmiş hâlde." }
+];

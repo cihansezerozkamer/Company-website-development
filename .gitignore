@@ -1,0 +1,5 @@
+# Yalnızca bu bilgisayarda kalan notlar ve eski dosyalar
+_yerel/
+.DS_Store
+%SystemDrive%/
+.claude/

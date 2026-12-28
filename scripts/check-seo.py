@@ -7,6 +7,8 @@ from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parent.parent
 ORIGIN = 'https://xn--istkesintisizg-tjb94a.com'
+# Dizine girmeyen yardımcı sayfalar
+NOINDEX = {'urun-detay.html', '404.html', 'tesekkurler.html'}
 
 
 class Page(HTMLParser):
@@ -76,8 +78,9 @@ def check():
             assert len(page.h1) == 1 and page.h1[0], 'Tek ve dolu H1 gerekli'
             assert page.main_count == 1, 'Tek main gerekli'
             assert page.title, 'Başlık eksik'
-            if file.name == 'urun-detay.html':
-                assert 'noindex' in page.meta['robots'], 'Eski şablon noindex olmalı'
+            assert 'placeholder olarak' not in file.read_text(encoding='utf-8'), 'Taslak metin kalmış'
+            if file.name in NOINDEX:
+                assert 'noindex' in page.meta['robots'], 'Yardımcı sayfa noindex olmalı'
             else:
                 expected = ORIGIN + ('/' if file.name == 'index.html' else '/' + file.name)
                 assert page.canonical == [expected], 'Canonical yanlış veya yineleniyor'
@@ -99,7 +102,7 @@ def check():
         except (AssertionError, KeyError, ValueError) as e:
             raise AssertionError(f'{file.name}: {e}') from e
     canonical_pages = {p.canonical[0] for p in pages.values() if p.canonical}
-    titles = [p.title for name, p in pages.items() if name != 'urun-detay.html']
+    titles = [p.title for name, p in pages.items() if name not in NOINDEX]
     assert len(titles) == len(set(titles)), 'Tekrarlanan sayfa başlığı'
     sitemap = ElementTree.parse(ROOT / 'sitemap.xml')
     urls = [n.text for n in sitemap.findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]

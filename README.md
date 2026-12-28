@@ -37,12 +37,14 @@ mevcut üç KVA görselinin kırmızı neon tonuna uyarlanmış `*-red.png` gör
 kullanır. Bu 640 × 405 piksel görseller ImageGen ile hazırlanmıştır;
 üretim komutları `scripts/product-image-prompts.json` içindedir.
 `build-product-images.py` kaynak thumbnail'leri yeniden üretir; kırmızı arka planlı
-kart görsellerini değiştirmez.
+kart görsellerini değiştirmez. Site bu PNG kaynakların hafif `.jpg` kopyalarını kullanır;
+kaynak PNG değişirse aynı adlı JPG kopyası da yenilenmelidir.
 
 ## Ürün dokümanları
 
 Ürünün `document` alanı DOCX veya PDF yolunu belirtir. PDF ürünlerinin `documentPages`
-dizisi tüm broşür sayfalarının PNG önizlemelerini içerir. İncele sayfası bu sayfaları
+dizisi tüm broşür sayfalarının WebP önizlemelerini içerir (`build-product-images.py`
+PNG üretir; PNG değişirse aynı adlı WebP kopyası da yenilenmelidir). İncele sayfası bu sayfaları
 responsive olarak gösterir; sayfaya tıklamak orijinal PDF'yi açar, indirme düğmesi
 orijinal dokümanı indirir. Kaynak dokümanlar değiştirilmez; DOCX önizlemesindeki
 On-Line yazımı gösterim sırasında düzenlenir.
@@ -88,4 +90,13 @@ değerlendirmesi bulunmadığından `Product` zengin sonuç işaretlemesi üreti
 `offers`, `review` veya `aggregateRating` bilgileri sayfada görünen gerçek
 verilerle birlikte sağlanmalıdır. `check-seo.py` bu alanların eksikliğini kontrol eder.
 
-Yapılan düzenlemeler ve Google tarafında kalan adım: `seo-yapilanlar.md`.
+Sık sorulan sorular `siteData.faq`, Uygulamalarımız sayfası `siteData.cases` içindedir.
+Uygulamalara yalnızca gerçekten yapılmış işleri ekleyin. `gizlilik.html`,
+`uygulamalar.html`, `404.html` ve `tesekkurler.html` metinleri `scripts/build-seo.cjs`
+içindedir; son ikisi dizine kapalıdır. Form gönderilince WhatsApp açılır ve ziyaretçi
+`tesekkurler.html` sayfasına geçer.
+
+Güvenlik politikası (CSP) `scripts/build-seo.cjs` içindeki `csp` değeridir ve tüm sayfalara
+eklenir. Analiz aracı gibi yeni bir dış kaynak eklenirse burada izin verilmelidir.
+
+Çalışma notları yayınlanmaz; yalnızca yerel `_yerel/` klasöründe tutulur.
